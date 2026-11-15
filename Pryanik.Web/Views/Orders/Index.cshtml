@@ -1,0 +1,7 @@
+@model List<Order>
+@{ ViewData["Title"] = "Мои заказы"; }
+<section class="container page-header"><p class="eyebrow">ИСТОРИЯ ПОКУПОК</p><h1>Мои <em>заказы</em></h1><p>Все оформленные покупки и их текущие статусы.</p></section>
+<section class="container section-bottom">
+  @if(Model.Count == 0){<div class="empty"><h2>Заказов пока нет</h2><p>Выберите игрушки в каталоге и оформите первую покупку.</p><a class="button" asp-controller="Catalog" asp-action="Index">Выбрать украшения</a></div>}
+  else{<div class="table-wrap"><table class="data-table"><thead><tr><th>Номер</th><th>Дата</th><th>Сумма</th><th>Статус</th><th></th></tr></thead><tbody>@foreach(var order in Model){<tr><td><strong>@order.Number</strong></td><td>@order.CreatedAtUtc.ToLocalTime().ToString("dd.MM.yyyy HH:mm")</td><td>@order.TotalAmount.ToString("N0") ₽</td><td><span class="status status-@order.Status">@ShopLabels.Order(order.Status)</span></td><td><a class="underlined" asp-action="Details" asp-route-id="@order.Id">Подробнее</a></td></tr>}</tbody></table></div>}
+</section>

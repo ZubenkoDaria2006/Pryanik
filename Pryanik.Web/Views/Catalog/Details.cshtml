@@ -1,0 +1,55 @@
+@model Product
+@{
+    ViewData["Title"] = Model.Name;
+}
+
+<section class="container breadcrumb">
+    <a asp-action="Index">Каталог</a>
+    <span> / </span>
+    <span>@Model.Category.Name</span>
+</section>
+
+<section class="container product-page">
+    <div class="product-page-image">
+        <img src="@Model.ImagePath" alt="@Model.Name" />
+    </div>
+    <div class="product-page-content">
+        <p class="eyebrow">@Model.Category.Name.ToUpper()</p>
+        <h1>@Model.Name</h1>
+        <div class="product-price">@Model.Price.ToString("N0") ₽</div>
+        <p class="detail-description">@Model.Description</p>
+        <div class="detail-spec">
+            <span>Характеристики</span>
+            <strong>@Model.Characteristics</strong>
+        </div>
+        <div class="detail-spec">
+            <span>Наличие</span>
+            <strong>@(Model.StockQuantity > 0 ? $"На складе {Model.StockQuantity} шт." : "Нет в наличии")</strong>
+        </div>
+
+        @if (User.IsInRole(ShopRoles.Buyer))
+        {
+            <form asp-controller="Cart" asp-action="Add" method="post" class="purchase-form">
+                <input type="hidden" name="productId" value="@Model.Id" />
+                <label class="field">
+                    <span>Количество</span>
+                    <input type="number" name="quantity" value="1" min="1"
+                           max="@Math.Min(Model.StockQuantity, 100)" required />
+                </label>
+                <button type="submit" class="button" disabled="@(Model.StockQuantity == 0)">
+                    Добавить в корзину
+                </button>
+            </form>
+        }
+        else if (!User.Identity?.IsAuthenticated ?? true)
+        {
+            <a class="button" asp-controller="Account" asp-action="Login">Войти, чтобы купить</a>
+        }
+        else
+        {
+            <p class="muted">Покупки доступны учётной записи покупателя.</p>
+        }
+
+        <div class="detail-note">Историю заказов можно посмотреть в личном кабинете.</div>
+    </div>
+</section>

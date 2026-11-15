@@ -1,0 +1,38 @@
+@model CustomToy
+@{
+    var fill = Model.Color switch
+    {
+        "Красный" => "#bb4d44",
+        "Зелёный" => "#527e60",
+        "Золотой" => "#c7a15f",
+        "Белый" => "#e6e3d6",
+        "Синий" => "#4d7291",
+        _ => "#bb4d44"
+    };
+    var path = Model.Shape switch
+    {
+        "Звезда" => "M70 10 L83 49 L124 50 L92 75 L103 117 L70 94 L37 117 L48 75 L16 50 L57 49 Z",
+        "Сердце" => "M70 120 C53 108 17 80 15 52 C12 26 37 16 55 28 Q65 35 70 46 Q75 35 85 28 C103 16 128 26 125 52 C123 80 87 108 70 120 Z",
+        "Пряник" => "M70 14 C48 14 42 30 45 45 L27 42 C10 39 7 61 22 67 L43 72 L34 91 L25 107 C15 121 32 132 44 119 L61 98 L70 103 L79 98 L96 119 C108 132 125 121 115 107 L106 91 L97 72 L118 67 C133 61 130 39 113 42 L95 45 C98 30 92 14 70 14 Z",
+        _ => "M70 17 A53 53 0 1 1 69.99 17 Z"
+    };
+}
+<svg class="custom-toy-mini" viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="@Model.Summary">
+    <path d="M64 21 V11 Q64 5 70 5 Q76 5 76 11 V21" fill="none" stroke="#ae8b60" stroke-width="4" />
+    <path d="@path" fill="@fill" stroke="#655449" stroke-opacity=".5" stroke-width="3" stroke-linejoin="round" />
+    @if (Model.Material == "Дерево")
+    {
+        <path d="M40 73 Q70 60 100 75 M46 87 Q70 77 93 89" fill="none" stroke="#68462e" stroke-opacity=".22" stroke-width="3" />
+    }
+    @if (Model.Material == "Стекло")
+    {
+        <path d="M40 47 Q47 28 63 29" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".75" fill="none" />
+    }
+    @if (!string.IsNullOrWhiteSpace(Model.Inscription))
+    {
+        var shortText = Model.Inscription.Length > 12 ? Model.Inscription[..11] + "…" : Model.Inscription;
+        <g>
+            <text x="70" y="78" text-anchor="middle" font-family="Georgia,serif" font-weight="600" font-size="10" fill="#fffaf0">@shortText</text>
+        </g>
+    }
+</svg>

@@ -1,0 +1,40 @@
+@model Cart
+@{
+    ViewData["Title"] = "Корзина";
+    var sum = Model.Items.Sum(x => x.Total);
+}
+<section class="container page-header"><p class="eyebrow">КОРЗИНА</p><h1>Корзина <em>покупок</em></h1><p>Проверьте выбранные товары и их количество перед оформлением.</p></section>
+<section class="container cart-layout">
+  @if (Model.Items.Count == 0)
+  {
+    <div class="empty full-column"><h2>Пока пусто</h2><p>Добавьте товары из каталога, чтобы оформить заказ.</p><a class="button" asp-controller="Catalog" asp-action="Index">Перейти в каталог</a></div>
+  }
+  else
+  {
+    <div class="cart-items">
+      @foreach (var item in Model.Items)
+      {
+        <div class="cart-line">
+          <div class="cart-thumbnail">
+              @if (item.CustomToy != null)
+              {
+                <partial name="_CustomToyThumbnail" model="item.CustomToy" />
+              }
+              else
+              {
+                <img src="@(item.Product?.ImagePath ?? "/images/toy-default.svg")" alt="" />
+              }
+            </div>
+          <div class="cart-item-info"><h3>@item.DisplayName</h3><p>@(item.CustomToy?.Summary ?? item.Product?.Characteristics)</p><strong>@item.UnitPrice.ToString("N0") ₽ / шт.</strong></div>
+          <div class="cart-actions">
+            <form asp-action="Update" method="post" class="quantity-form"><input type="hidden" name="itemId" value="@item.Id" /><input aria-label="Количество" name="quantity" type="number" value="@item.Quantity" min="1" max="@(item.CustomToyId.HasValue ? 1 : Math.Min(item.Product?.StockQuantity ?? 1, 100))" /><button type="submit" class="text-button">Изменить</button></form>
+            <form asp-action="Remove" method="post"><input type="hidden" name="itemId" value="@item.Id" /><button class="button-link muted" type="submit">Удалить</button></form>
+          </div>
+          <div class="cart-line-total">@item.Total.ToString("N0") ₽</div>
+        </div>
+      }
+      <form asp-action="Clear" method="post"><button class="button-ghost" type="submit" data-confirm="Очистить всю корзину?">Очистить корзину</button></form>
+    </div>
+    <aside class="order-summary"><p class="eyebrow">ВАШ ЗАКАЗ</p><h2>Итого</h2><div class="summary-line"><span>Товары (@Model.Items.Sum(x=>x.Quantity))</span><strong>@sum.ToString("N0") ₽</strong></div><div class="summary-line muted"><span>Доставка</span><span>Указывается при оформлении</span></div><div class="summary-total"><span>К оплате</span><strong>@sum.ToString("N0") ₽</strong></div><a class="button button-wide" asp-controller="Orders" asp-action="Checkout">Оформить заказ</a><p class="small muted">Оплата происходит отдельно после оформления заказа.</p></aside>
+  }
+</section>

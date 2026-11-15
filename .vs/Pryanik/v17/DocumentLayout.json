@@ -1,0 +1,325 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ZubenkoDaria\\Desktop\\Pryanik_Full_Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DAB6C726-0B42-4368-9E65-22A5A8CC8A8A}|Pryanik.Web\\Pryanik.Web.csproj|c:\\users\\zubenkodaria\\desktop\\pryanik_full_project\\pryanik.web\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAB6C726-0B42-4368-9E65-22A5A8CC8A8A}|Pryanik.Web\\Pryanik.Web.csproj|solutionrelative:pryanik.web\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAB6C726-0B42-4368-9E65-22A5A8CC8A8A}|Pryanik.Web\\Pryanik.Web.csproj|c:\\users\\zubenkodaria\\desktop\\pryanik_full_project\\pryanik.web\\wwwroot\\js\\constructor.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{DAB6C726-0B42-4368-9E65-22A5A8CC8A8A}|Pryanik.Web\\Pryanik.Web.csproj|solutionrelative:pryanik.web\\wwwroot\\js\\constructor.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAB6C726-0B42-4368-9E65-22A5A8CC8A8A}|Pryanik.Web\\Pryanik.Web.csproj|c:\\users\\zubenkodaria\\desktop\\pryanik_full_project\\pryanik.web\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{DAB6C726-0B42-4368-9E65-22A5A8CC8A8A}|Pryanik.Web\\Pryanik.Web.csproj|solutionrelative:pryanik.web\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAB6C726-0B42-4368-9E65-22A5A8CC8A8A}|Pryanik.Web\\Pryanik.Web.csproj|c:\\users\\zubenkodaria\\desktop\\pryanik_full_project\\pryanik.web\\wwwroot\\images\\deer.svg||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{DAB6C726-0B42-4368-9E65-22A5A8CC8A8A}|Pryanik.Web\\Pryanik.Web.csproj|solutionrelative:pryanik.web\\wwwroot\\images\\deer.svg||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAB6C726-0B42-4368-9E65-22A5A8CC8A8A}|Pryanik.Web\\Pryanik.Web.csproj|c:\\users\\zubenkodaria\\desktop\\pryanik_full_project\\pryanik.web\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{DAB6C726-0B42-4368-9E65-22A5A8CC8A8A}|Pryanik.Web\\Pryanik.Web.csproj|solutionrelative:pryanik.web\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAB6C726-0B42-4368-9E65-22A5A8CC8A8A}|Pryanik.Web\\Pryanik.Web.csproj|c:\\users\\zubenkodaria\\desktop\\pryanik_full_project\\pryanik.web\\wwwroot\\css\\constructor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{DAB6C726-0B42-4368-9E65-22A5A8CC8A8A}|Pryanik.Web\\Pryanik.Web.csproj|solutionrelative:pryanik.web\\wwwroot\\css\\constructor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAB6C726-0B42-4368-9E65-22A5A8CC8A8A}|Pryanik.Web\\Pryanik.Web.csproj|c:\\users\\zubenkodaria\\desktop\\pryanik_full_project\\pryanik.web\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAB6C726-0B42-4368-9E65-22A5A8CC8A8A}|Pryanik.Web\\Pryanik.Web.csproj|solutionrelative:pryanik.web\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAB6C726-0B42-4368-9E65-22A5A8CC8A8A}|Pryanik.Web\\Pryanik.Web.csproj|c:\\users\\zubenkodaria\\desktop\\pryanik_full_project\\pryanik.web\\controllers\\managercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAB6C726-0B42-4368-9E65-22A5A8CC8A8A}|Pryanik.Web\\Pryanik.Web.csproj|solutionrelative:pryanik.web\\controllers\\managercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAB6C726-0B42-4368-9E65-22A5A8CC8A8A}|Pryanik.Web\\Pryanik.Web.csproj|c:\\users\\zubenkodaria\\desktop\\pryanik_full_project\\pryanik.web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAB6C726-0B42-4368-9E65-22A5A8CC8A8A}|Pryanik.Web\\Pryanik.Web.csproj|solutionrelative:pryanik.web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAB6C726-0B42-4368-9E65-22A5A8CC8A8A}|Pryanik.Web\\Pryanik.Web.csproj|c:\\users\\zubenkodaria\\desktop\\pryanik_full_project\\pryanik.web\\controllers\\customtoyscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAB6C726-0B42-4368-9E65-22A5A8CC8A8A}|Pryanik.Web\\Pryanik.Web.csproj|solutionrelative:pryanik.web\\controllers\\customtoyscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAB6C726-0B42-4368-9E65-22A5A8CC8A8A}|Pryanik.Web\\Pryanik.Web.csproj|c:\\users\\zubenkodaria\\desktop\\pryanik_full_project\\pryanik.web\\controllers\\catalogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAB6C726-0B42-4368-9E65-22A5A8CC8A8A}|Pryanik.Web\\Pryanik.Web.csproj|solutionrelative:pryanik.web\\controllers\\catalogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAB6C726-0B42-4368-9E65-22A5A8CC8A8A}|Pryanik.Web\\Pryanik.Web.csproj|c:\\users\\zubenkodaria\\desktop\\pryanik_full_project\\pryanik.web\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAB6C726-0B42-4368-9E65-22A5A8CC8A8A}|Pryanik.Web\\Pryanik.Web.csproj|solutionrelative:pryanik.web\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAB6C726-0B42-4368-9E65-22A5A8CC8A8A}|Pryanik.Web\\Pryanik.Web.csproj|c:\\users\\zubenkodaria\\desktop\\pryanik_full_project\\pryanik.web\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAB6C726-0B42-4368-9E65-22A5A8CC8A8A}|Pryanik.Web\\Pryanik.Web.csproj|solutionrelative:pryanik.web\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAB6C726-0B42-4368-9E65-22A5A8CC8A8A}|Pryanik.Web\\Pryanik.Web.csproj|c:\\users\\zubenkodaria\\desktop\\pryanik_full_project\\pryanik.web\\models\\shopmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAB6C726-0B42-4368-9E65-22A5A8CC8A8A}|Pryanik.Web\\Pryanik.Web.csproj|solutionrelative:pryanik.web\\models\\shopmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAB6C726-0B42-4368-9E65-22A5A8CC8A8A}|Pryanik.Web\\Pryanik.Web.csproj|c:\\users\\zubenkodaria\\desktop\\pryanik_full_project\\pryanik.web\\wwwroot\\images\\toy-default.svg||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{DAB6C726-0B42-4368-9E65-22A5A8CC8A8A}|Pryanik.Web\\Pryanik.Web.csproj|solutionrelative:pryanik.web\\wwwroot\\images\\toy-default.svg||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAB6C726-0B42-4368-9E65-22A5A8CC8A8A}|Pryanik.Web\\Pryanik.Web.csproj|c:\\users\\zubenkodaria\\desktop\\pryanik_full_project\\pryanik.web\\wwwroot\\images\\ball.svg||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{DAB6C726-0B42-4368-9E65-22A5A8CC8A8A}|Pryanik.Web\\Pryanik.Web.csproj|solutionrelative:pryanik.web\\wwwroot\\images\\ball.svg||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAB6C726-0B42-4368-9E65-22A5A8CC8A8A}|Pryanik.Web\\Pryanik.Web.csproj|c:\\users\\zubenkodaria\\desktop\\pryanik_full_project\\pryanik.web\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAB6C726-0B42-4368-9E65-22A5A8CC8A8A}|Pryanik.Web\\Pryanik.Web.csproj|solutionrelative:pryanik.web\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAB6C726-0B42-4368-9E65-22A5A8CC8A8A}|Pryanik.Web\\Pryanik.Web.csproj|c:\\users\\zubenkodaria\\desktop\\pryanik_full_project\\pryanik.web\\viewmodels\\forms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAB6C726-0B42-4368-9E65-22A5A8CC8A8A}|Pryanik.Web\\Pryanik.Web.csproj|solutionrelative:pryanik.web\\viewmodels\\forms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAB6C726-0B42-4368-9E65-22A5A8CC8A8A}|Pryanik.Web\\Pryanik.Web.csproj|c:\\users\\zubenkodaria\\desktop\\pryanik_full_project\\pryanik.web\\wwwroot\\images\\bell.svg||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{DAB6C726-0B42-4368-9E65-22A5A8CC8A8A}|Pryanik.Web\\Pryanik.Web.csproj|solutionrelative:pryanik.web\\wwwroot\\images\\bell.svg||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 438,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CatalogController.cs",
+              "DocumentMoniker": "C:\\Users\\ZubenkoDaria\\Desktop\\Pryanik_Full_Project\\Pryanik.Web\\Controllers\\CatalogController.cs",
+              "RelativeDocumentMoniker": "Pryanik.Web\\Controllers\\CatalogController.cs",
+              "ToolTip": "C:\\Users\\ZubenkoDaria\\Desktop\\Pryanik_Full_Project\\Pryanik.Web\\Controllers\\CatalogController.cs",
+              "RelativeToolTip": "Pryanik.Web\\Controllers\\CatalogController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-30T20:03:39.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "constructor.css",
+              "DocumentMoniker": "C:\\Users\\ZubenkoDaria\\Desktop\\Pryanik_Full_Project\\Pryanik.Web\\wwwroot\\css\\constructor.css",
+              "RelativeDocumentMoniker": "Pryanik.Web\\wwwroot\\css\\constructor.css",
+              "ToolTip": "C:\\Users\\ZubenkoDaria\\Desktop\\Pryanik_Full_Project\\Pryanik.Web\\wwwroot\\css\\constructor.css",
+              "RelativeToolTip": "Pryanik.Web\\wwwroot\\css\\constructor.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-10-30T19:52:37.319Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "site.js",
+              "DocumentMoniker": "C:\\Users\\ZubenkoDaria\\Desktop\\Pryanik_Full_Project\\Pryanik.Web\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "Pryanik.Web\\wwwroot\\js\\site.js",
+              "ToolTip": "C:\\Users\\ZubenkoDaria\\Desktop\\Pryanik_Full_Project\\Pryanik.Web\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "Pryanik.Web\\wwwroot\\js\\site.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-10-30T19:52:32.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "constructor.js",
+              "DocumentMoniker": "C:\\Users\\ZubenkoDaria\\Desktop\\Pryanik_Full_Project\\Pryanik.Web\\wwwroot\\js\\constructor.js",
+              "RelativeDocumentMoniker": "Pryanik.Web\\wwwroot\\js\\constructor.js",
+              "ToolTip": "C:\\Users\\ZubenkoDaria\\Desktop\\Pryanik_Full_Project\\Pryanik.Web\\wwwroot\\js\\constructor.js",
+              "RelativeToolTip": "Pryanik.Web\\wwwroot\\js\\constructor.js",
+              "ViewState": "AgIAACsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-10-30T19:52:25.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\ZubenkoDaria\\Desktop\\Pryanik_Full_Project\\Pryanik.Web\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Pryanik.Web\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\ZubenkoDaria\\Desktop\\Pryanik_Full_Project\\Pryanik.Web\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Pryanik.Web\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-30T20:03:21.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\ZubenkoDaria\\Desktop\\Pryanik_Full_Project\\Pryanik.Web\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "Pryanik.Web\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\ZubenkoDaria\\Desktop\\Pryanik_Full_Project\\Pryanik.Web\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "Pryanik.Web\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-30T20:03:55.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "deer.svg",
+              "DocumentMoniker": "C:\\Users\\ZubenkoDaria\\Desktop\\Pryanik_Full_Project\\Pryanik.Web\\wwwroot\\images\\deer.svg",
+              "RelativeDocumentMoniker": "Pryanik.Web\\wwwroot\\images\\deer.svg",
+              "ToolTip": "C:\\Users\\ZubenkoDaria\\Desktop\\Pryanik_Full_Project\\Pryanik.Web\\wwwroot\\images\\deer.svg",
+              "RelativeToolTip": "Pryanik.Web\\wwwroot\\images\\deer.svg",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAMfSURBVDhPjZTvaxt1HMdf37t87y6JWXLmGjMTG6mbIPHJfgjdaFWoWB/oCoWCqKWrtj6X5YE\u002BEp8L/QcU0YdFEYaCTGTOSR3UueG6B1pltprRadtr0/TussvlfLBd6JKU7QX34Ph83q/vr7uvYH\u002BU6enp41NTU4PpdNrqLEZ4nrcxPz\u002B/ODc39xNh2Ip1NtxFVCqVV0ZHR18tlUqDlmXFhBCdPQDU6/WmaZqfAZcQQnQJTdNMTU5ODo\u002BPj79eLBaHDMPIJxIJ9hMGQYCUMgsIAGVvsVAoZMfGxk7OzMy8WS6Xn0smk3lFuadlP9qjtbszmUxqZGTkeKVSeWtgYOBlwzD6AMIwjFoeiLZwYmJieHZ2dtayrFO\u002B70vHcWg0GrRarXsT9yESKrlcbrBQKDyraZoWLUEaCVyZ5NdtWN6BbR\u002BC\u002B0w4EopEIpFNpVJWPB7HMAwCKfnF1Tm7qnP1imD9AuxeAv8vCL0Oyx7aS1ZVFU3TkJqkqbX4PfA5f7PF4qKC8lWTxOdrKF/\u002BR3DBofUnhLeBHrPtOsLbYZN/gjW\u002B2LjF9Rsupasw8mODQ1cuY36/QOzsMsF5l7AGYdCZ7iFs4HHZX\u002BLa9r9sew3iT0PmA4i/b6DlP0Gufoj6xw\u002BEN4FmZ7qHsEnAerDJjvyNrdwa9ScD1Gck4sRjiJckoriE2LyIMJogutfcJZRI\u002BtWDaMllNh/5lqX8N5zTL3JNX2Dn8C1EsYbQNhDpFuJOOty7m11CQ\u002Bgck09x9KGAormAHf\u002BU72ofccP\u002BGDf2N\u002BTTiP4c4gCgdqZ7CDWhUlT7OKMP8Z7Rxyn1OofqX1N2fuZAYEHpBBw7AnENlO7/u0t455vW6NOP8LzxAqfli7wWH6XfOoP2xLtw8m0YHOoMtekpFEJBqjlS8SGs9Gkezr6DZr6BcnAYHj0MGbMz1KYtDO/Sfhc6gZLHj5XxlKN4PI6vmwSaTth9A3UdSuj7/obruquO41Sjp16vV2u1WnVra6tq23a1VqtVd3d323XHcaqu6676vr8eSaMLNrRt\u002B9zKyoptGEY2Gu1B8Dxv3bbtxUj4P5M0LJYoUlCgAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-11-06T15:27:07.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CustomToysController.cs",
+              "DocumentMoniker": "C:\\Users\\ZubenkoDaria\\Desktop\\Pryanik_Full_Project\\Pryanik.Web\\Controllers\\CustomToysController.cs",
+              "RelativeDocumentMoniker": "Pryanik.Web\\Controllers\\CustomToysController.cs",
+              "ToolTip": "C:\\Users\\ZubenkoDaria\\Desktop\\Pryanik_Full_Project\\Pryanik.Web\\Controllers\\CustomToysController.cs",
+              "RelativeToolTip": "Pryanik.Web\\Controllers\\CustomToysController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-30T20:03:43.275Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\ZubenkoDaria\\Desktop\\Pryanik_Full_Project\\Pryanik.Web\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Pryanik.Web\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\ZubenkoDaria\\Desktop\\Pryanik_Full_Project\\Pryanik.Web\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Pryanik.Web\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-30T20:03:45.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\ZubenkoDaria\\Desktop\\Pryanik_Full_Project\\Pryanik.Web\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "Pryanik.Web\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\ZubenkoDaria\\Desktop\\Pryanik_Full_Project\\Pryanik.Web\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "Pryanik.Web\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-10-30T19:52:39.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ManagerController.cs",
+              "DocumentMoniker": "C:\\Users\\ZubenkoDaria\\Desktop\\Pryanik_Full_Project\\Pryanik.Web\\Controllers\\ManagerController.cs",
+              "RelativeDocumentMoniker": "Pryanik.Web\\Controllers\\ManagerController.cs",
+              "ToolTip": "C:\\Users\\ZubenkoDaria\\Desktop\\Pryanik_Full_Project\\Pryanik.Web\\Controllers\\ManagerController.cs",
+              "RelativeToolTip": "Pryanik.Web\\Controllers\\ManagerController.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-30T20:03:49.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\ZubenkoDaria\\Desktop\\Pryanik_Full_Project\\Pryanik.Web\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "Pryanik.Web\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\ZubenkoDaria\\Desktop\\Pryanik_Full_Project\\Pryanik.Web\\Controllers\\CartController.cs",
+              "RelativeToolTip": "Pryanik.Web\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-30T20:03:34.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\ZubenkoDaria\\Desktop\\Pryanik_Full_Project\\Pryanik.Web\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Pryanik.Web\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\ZubenkoDaria\\Desktop\\Pryanik_Full_Project\\Pryanik.Web\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Pryanik.Web\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-30T20:03:30.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "toy-default.svg",
+              "DocumentMoniker": "C:\\Users\\ZubenkoDaria\\Desktop\\Pryanik_Full_Project\\Pryanik.Web\\wwwroot\\images\\toy-default.svg",
+              "RelativeDocumentMoniker": "Pryanik.Web\\wwwroot\\images\\toy-default.svg",
+              "ToolTip": "C:\\Users\\ZubenkoDaria\\Desktop\\Pryanik_Full_Project\\Pryanik.Web\\wwwroot\\images\\toy-default.svg",
+              "RelativeToolTip": "Pryanik.Web\\wwwroot\\images\\toy-default.svg",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAMfSURBVDhPjZTvaxt1HMdf37t87y6JWXLmGjMTG6mbIPHJfgjdaFWoWB/oCoWCqKWrtj6X5YE\u002BEp8L/QcU0YdFEYaCTGTOSR3UueG6B1pltprRadtr0/TussvlfLBd6JKU7QX34Ph83q/vr7uvYH\u002BU6enp41NTU4PpdNrqLEZ4nrcxPz\u002B/ODc39xNh2Ip1NtxFVCqVV0ZHR18tlUqDlmXFhBCdPQDU6/WmaZqfAZcQQnQJTdNMTU5ODo\u002BPj79eLBaHDMPIJxIJ9hMGQYCUMgsIAGVvsVAoZMfGxk7OzMy8WS6Xn0smk3lFuadlP9qjtbszmUxqZGTkeKVSeWtgYOBlwzD6AMIwjFoeiLZwYmJieHZ2dtayrFO\u002B70vHcWg0GrRarXsT9yESKrlcbrBQKDyraZoWLUEaCVyZ5NdtWN6BbR\u002BC\u002B0w4EopEIpFNpVJWPB7HMAwCKfnF1Tm7qnP1imD9AuxeAv8vCL0Oyx7aS1ZVFU3TkJqkqbX4PfA5f7PF4qKC8lWTxOdrKF/\u002BR3DBofUnhLeBHrPtOsLbYZN/gjW\u002B2LjF9Rsupasw8mODQ1cuY36/QOzsMsF5l7AGYdCZ7iFs4HHZX\u002BLa9r9sew3iT0PmA4i/b6DlP0Gufoj6xw\u002BEN4FmZ7qHsEnAerDJjvyNrdwa9ScD1Gck4sRjiJckoriE2LyIMJogutfcJZRI\u002BtWDaMllNh/5lqX8N5zTL3JNX2Dn8C1EsYbQNhDpFuJOOty7m11CQ\u002Bgck09x9KGAormAHf\u002BU72ofccP\u002BGDf2N\u002BTTiP4c4gCgdqZ7CDWhUlT7OKMP8Z7Rxyn1OofqX1N2fuZAYEHpBBw7AnENlO7/u0t455vW6NOP8LzxAqfli7wWH6XfOoP2xLtw8m0YHOoMtekpFEJBqjlS8SGs9Gkezr6DZr6BcnAYHj0MGbMz1KYtDO/Sfhc6gZLHj5XxlKN4PI6vmwSaTth9A3UdSuj7/obruquO41Sjp16vV2u1WnVra6tq23a1VqtVd3d323XHcaqu6676vr8eSaMLNrRt\u002B9zKyoptGEY2Gu1B8Dxv3bbtxUj4P5M0LJYoUlCgAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-10-30T19:52:13.24Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ball.svg",
+              "DocumentMoniker": "C:\\Users\\ZubenkoDaria\\Desktop\\Pryanik_Full_Project\\Pryanik.Web\\wwwroot\\images\\ball.svg",
+              "RelativeDocumentMoniker": "Pryanik.Web\\wwwroot\\images\\ball.svg",
+              "ToolTip": "C:\\Users\\ZubenkoDaria\\Desktop\\Pryanik_Full_Project\\Pryanik.Web\\wwwroot\\images\\ball.svg",
+              "RelativeToolTip": "Pryanik.Web\\wwwroot\\images\\ball.svg",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAMfSURBVDhPjZTvaxt1HMdf37t87y6JWXLmGjMTG6mbIPHJfgjdaFWoWB/oCoWCqKWrtj6X5YE\u002BEp8L/QcU0YdFEYaCTGTOSR3UueG6B1pltprRadtr0/TussvlfLBd6JKU7QX34Ph83q/vr7uvYH\u002BU6enp41NTU4PpdNrqLEZ4nrcxPz\u002B/ODc39xNh2Ip1NtxFVCqVV0ZHR18tlUqDlmXFhBCdPQDU6/WmaZqfAZcQQnQJTdNMTU5ODo\u002BPj79eLBaHDMPIJxIJ9hMGQYCUMgsIAGVvsVAoZMfGxk7OzMy8WS6Xn0smk3lFuadlP9qjtbszmUxqZGTkeKVSeWtgYOBlwzD6AMIwjFoeiLZwYmJieHZ2dtayrFO\u002B70vHcWg0GrRarXsT9yESKrlcbrBQKDyraZoWLUEaCVyZ5NdtWN6BbR\u002BC\u002B0w4EopEIpFNpVJWPB7HMAwCKfnF1Tm7qnP1imD9AuxeAv8vCL0Oyx7aS1ZVFU3TkJqkqbX4PfA5f7PF4qKC8lWTxOdrKF/\u002BR3DBofUnhLeBHrPtOsLbYZN/gjW\u002B2LjF9Rsupasw8mODQ1cuY36/QOzsMsF5l7AGYdCZ7iFs4HHZX\u002BLa9r9sew3iT0PmA4i/b6DlP0Gufoj6xw\u002BEN4FmZ7qHsEnAerDJjvyNrdwa9ScD1Gck4sRjiJckoriE2LyIMJogutfcJZRI\u002BtWDaMllNh/5lqX8N5zTL3JNX2Dn8C1EsYbQNhDpFuJOOty7m11CQ\u002Bgck09x9KGAormAHf\u002BU72ofccP\u002BGDf2N\u002BTTiP4c4gCgdqZ7CDWhUlT7OKMP8Z7Rxyn1OofqX1N2fuZAYEHpBBw7AnENlO7/u0t455vW6NOP8LzxAqfli7wWH6XfOoP2xLtw8m0YHOoMtekpFEJBqjlS8SGs9Gkezr6DZr6BcnAYHj0MGbMz1KYtDO/Sfhc6gZLHj5XxlKN4PI6vmwSaTth9A3UdSuj7/obruquO41Sjp16vV2u1WnVra6tq23a1VqtVd3d323XHcaqu6676vr8eSaMLNrRt\u002B9zKyoptGEY2Gu1B8Dxv3bbtxUj4P5M0LJYoUlCgAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-10-30T19:52:09.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "C:\\Users\\ZubenkoDaria\\Desktop\\Pryanik_Full_Project\\Pryanik.Web\\Services\\OrderService.cs",
+              "RelativeDocumentMoniker": "Pryanik.Web\\Services\\OrderService.cs",
+              "ToolTip": "C:\\Users\\ZubenkoDaria\\Desktop\\Pryanik_Full_Project\\Pryanik.Web\\Services\\OrderService.cs",
+              "RelativeToolTip": "Pryanik.Web\\Services\\OrderService.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAqwMcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-19T12:37:07.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ShopModels.cs",
+              "DocumentMoniker": "C:\\Users\\ZubenkoDaria\\Desktop\\Pryanik_Full_Project\\Pryanik.Web\\Models\\ShopModels.cs",
+              "RelativeDocumentMoniker": "Pryanik.Web\\Models\\ShopModels.cs",
+              "ToolTip": "C:\\Users\\ZubenkoDaria\\Desktop\\Pryanik_Full_Project\\Pryanik.Web\\Models\\ShopModels.cs",
+              "RelativeToolTip": "Pryanik.Web\\Models\\ShopModels.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwKAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-19T12:32:44.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Forms.cs",
+              "DocumentMoniker": "C:\\Users\\ZubenkoDaria\\Desktop\\Pryanik_Full_Project\\Pryanik.Web\\ViewModels\\Forms.cs",
+              "RelativeDocumentMoniker": "Pryanik.Web\\ViewModels\\Forms.cs",
+              "ToolTip": "C:\\Users\\ZubenkoDaria\\Desktop\\Pryanik_Full_Project\\Pryanik.Web\\ViewModels\\Forms.cs",
+              "RelativeToolTip": "Pryanik.Web\\ViewModels\\Forms.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAswAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-19T12:32:56.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "bell.svg",
+              "DocumentMoniker": "C:\\Users\\ZubenkoDaria\\Desktop\\Pryanik_Full_Project\\Pryanik.Web\\wwwroot\\images\\bell.svg",
+              "RelativeDocumentMoniker": "Pryanik.Web\\wwwroot\\images\\bell.svg",
+              "ToolTip": "C:\\Users\\ZubenkoDaria\\Desktop\\Pryanik_Full_Project\\Pryanik.Web\\wwwroot\\images\\bell.svg",
+              "RelativeToolTip": "Pryanik.Web\\wwwroot\\images\\bell.svg",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAMfSURBVDhPjZTvaxt1HMdf37t87y6JWXLmGjMTG6mbIPHJfgjdaFWoWB/oCoWCqKWrtj6X5YE\u002BEp8L/QcU0YdFEYaCTGTOSR3UueG6B1pltprRadtr0/TussvlfLBd6JKU7QX34Ph83q/vr7uvYH\u002BU6enp41NTU4PpdNrqLEZ4nrcxPz\u002B/ODc39xNh2Ip1NtxFVCqVV0ZHR18tlUqDlmXFhBCdPQDU6/WmaZqfAZcQQnQJTdNMTU5ODo\u002BPj79eLBaHDMPIJxIJ9hMGQYCUMgsIAGVvsVAoZMfGxk7OzMy8WS6Xn0smk3lFuadlP9qjtbszmUxqZGTkeKVSeWtgYOBlwzD6AMIwjFoeiLZwYmJieHZ2dtayrFO\u002B70vHcWg0GrRarXsT9yESKrlcbrBQKDyraZoWLUEaCVyZ5NdtWN6BbR\u002BC\u002B0w4EopEIpFNpVJWPB7HMAwCKfnF1Tm7qnP1imD9AuxeAv8vCL0Oyx7aS1ZVFU3TkJqkqbX4PfA5f7PF4qKC8lWTxOdrKF/\u002BR3DBofUnhLeBHrPtOsLbYZN/gjW\u002B2LjF9Rsupasw8mODQ1cuY36/QOzsMsF5l7AGYdCZ7iFs4HHZX\u002BLa9r9sew3iT0PmA4i/b6DlP0Gufoj6xw\u002BEN4FmZ7qHsEnAerDJjvyNrdwa9ScD1Gck4sRjiJckoriE2LyIMJogutfcJZRI\u002BtWDaMllNh/5lqX8N5zTL3JNX2Dn8C1EsYbQNhDpFuJOOty7m11CQ\u002Bgck09x9KGAormAHf\u002BU72ofccP\u002BGDf2N\u002BTTiP4c4gCgdqZ7CDWhUlT7OKMP8Z7Rxyn1OofqX1N2fuZAYEHpBBw7AnENlO7/u0t455vW6NOP8LzxAqfli7wWH6XfOoP2xLtw8m0YHOoMtekpFEJBqjlS8SGs9Gkezr6DZr6BcnAYHj0MGbMz1KYtDO/Sfhc6gZLHj5XxlKN4PI6vmwSaTth9A3UdSuj7/obruquO41Sjp16vV2u1WnVra6tq23a1VqtVd3d323XHcaqu6676vr8eSaMLNrRt\u002B9zKyoptGEY2Gu1B8Dxv3bbtxUj4P5M0LJYoUlCgAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-10-19T12:32:33.1Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
