@@ -13,7 +13,11 @@
       @if (HostEnvironment.IsDevelopment())
       {
         <form asp-action="Pay" method="post"><input type="hidden" name="id" value="@Model.Id" /><input type="hidden" name="simulateSuccess" value="true" /><button class="button button-wide" type="submit">Оплатить заказ</button></form>
+<<<<<<< HEAD
         <form asp-action="Pay" method="post"><input type="hidden" name="id" value="@Model.Id" /><input type="hidden" name="simulateSuccess" value="false" /><button class="button-ghost button-wide" type="submit">Провести отказ оплаты</button></form>
+=======
+        <form asp-action="Pay" method="post"><input type="hidden" name="id" value="@Model.Id" /><input type="hidden" name="simulateSuccess" value="false" /><button class="button-ghost button-wide" type="submit">Проверить отказ оплаты</button></form>
+>>>>>>> origin/master
       }
       else
       {

@@ -4,6 +4,11 @@ VisualStudioVersion = 17.0.31903.59
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Pryanik.Web", "Pryanik.Web\Pryanik.Web.csproj", "{DAB6C726-0B42-4368-9E65-22A5A8CC8A8A}"
 EndProject
+<<<<<<< HEAD
+=======
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Pryanik.SmokeTests", "tests\Pryanik.SmokeTests\Pryanik.SmokeTests.csproj", "{B67A0649-108E-4CE2-B68E-7566B65C6B52}"
+EndProject
+>>>>>>> origin/master
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -14,11 +19,21 @@ Global
 		{DAB6C726-0B42-4368-9E65-22A5A8CC8A8A}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{DAB6C726-0B42-4368-9E65-22A5A8CC8A8A}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{DAB6C726-0B42-4368-9E65-22A5A8CC8A8A}.Release|Any CPU.Build.0 = Release|Any CPU
+<<<<<<< HEAD
+=======
+		{B67A0649-108E-4CE2-B68E-7566B65C6B52}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B67A0649-108E-4CE2-B68E-7566B65C6B52}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B67A0649-108E-4CE2-B68E-7566B65C6B52}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B67A0649-108E-4CE2-B68E-7566B65C6B52}.Release|Any CPU.Build.0 = Release|Any CPU
+>>>>>>> origin/master
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
+<<<<<<< HEAD
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {80AF1B85-01C9-4A1F-98F1-4D2C3CDBDB33}
 	EndGlobalSection
+=======
+>>>>>>> origin/master
 EndGlobal
