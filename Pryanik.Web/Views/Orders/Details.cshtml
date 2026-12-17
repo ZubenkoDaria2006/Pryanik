@@ -1,0 +1,32 @@
+@inject Microsoft.AspNetCore.Hosting.IWebHostEnvironment HostEnvironment
+@model Order
+@{ ViewData["Title"] = "Заказ " + Model.Number; }
+<section class="container page-header"><p class="eyebrow">ИНФОРМАЦИЯ О ЗАКАЗЕ</p><h1>Заказ <em>@Model.Number</em></h1><p>Оформлен: @Model.CreatedAtUtc.ToLocalTime().ToString("dd.MM.yyyy HH:mm")</p><div class="detail-status"><span class="status status-@Model.Status">@ShopLabels.Order(Model.Status)</span></div></section>
+<section class="container checkout-grid section-bottom">
+  <div><div class="surface"><h2>Состав заказа</h2>@foreach(var item in Model.Items){<div class="summary-line border-bottom"><span><strong>@item.ProductName</strong> × @item.Quantity<br /><small class="muted">@item.CustomizationSummary</small></span><strong>@item.TotalPrice.ToString("N0") ₽</strong></div>}<div class="summary-total"><span>Итого</span><strong>@Model.TotalAmount.ToString("N0") ₽</strong></div></div>
+    <div class="surface margin-top"><h2>Доставка</h2><p><strong>@Model.Delivery.Recipient</strong></p><p>@Model.Delivery.Phone</p><p>@Model.Delivery.Address</p>@if(!string.IsNullOrWhiteSpace(Model.Delivery.Comment)){<p class="muted">@Model.Delivery.Comment</p>}</div>
+  </div>
+  <aside class="order-summary"><p class="eyebrow">СТАТУС ЗАКАЗА</p><h2>@ShopLabels.Order(Model.Status)</h2>
+    @if(Model.Status == OrderStatus.AwaitingPayment)
+    {
+      <div class="demo-notice">Проверьте состав заказа и итоговую сумму перед оплатой.</div>
+      @if (HostEnvironment.IsDevelopment())
+      {
+        <form asp-action="Pay" method="post"><input type="hidden" name="id" value="@Model.Id" /><input type="hidden" name="simulateSuccess" value="true" /><button class="button button-wide" type="submit">Оплатить заказ</button></form>
+        <form asp-action="Pay" method="post"><input type="hidden" name="id" value="@Model.Id" /><input type="hidden" name="simulateSuccess" value="false" /><button class="button-ghost button-wide" type="submit">Провести отказ оплаты</button></form>
+      }
+      else
+      {
+        <p class="muted">Онлайн-оплата будет доступна после подключения платёжного сервиса.</p>
+      }
+      <form asp-action="Cancel" method="post"><input type="hidden" name="id" value="@Model.Id" /><button class="button-link danger" type="submit" data-confirm="Точно отменить неоплаченный заказ?">Отменить заказ</button></form>
+    }
+    else if(Model.Status == OrderStatus.Paid){<p>Заказ оплачен. Ожидается подтверждение менеджером.</p>}
+    else if(Model.Status == OrderStatus.Confirmed){<p>Менеджер подтвердил ваш заказ.</p>}
+    else{<p>Заказ отменён. Изменение статуса больше невозможно.</p>}
+    <h3 class="subheading">История платежей</h3>
+    @if(!Model.Payments.Any()){<p class="muted small">Платежей пока нет.</p>}
+    else{@foreach(var payment in Model.Payments.OrderByDescending(x => x.CreatedAtUtc)){<div class="summary-line"><span>@payment.CreatedAtUtc.ToLocalTime().ToString("dd.MM HH:mm")</span><strong>@(payment.Status == PaymentStatus.Successful ? "Успешен" : "Неуспешен")</strong></div>}}
+    <a class="underlined" asp-action="Index">Вернуться к заказам</a>
+  </aside>
+</section>

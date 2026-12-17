@@ -1,0 +1,4 @@
+@model List<Order>
+@{ ViewData["Title"] = "Заказы покупателей"; }
+<section class="container page-header"><p class="eyebrow">КАБИНЕТ МЕНЕДЖЕРА</p><h1>Заказы <em>покупателей</em></h1><p>Подтверждение доступно только после успешной оплаты.</p></section>
+<section class="container section-bottom"><div class="table-wrap"><table class="data-table"><thead><tr><th>Номер заказа</th><th>Покупатель</th><th>Дата</th><th>Сумма</th><th>Статус</th><th></th></tr></thead><tbody>@foreach(var order in Model){<tr><td><strong>@order.Number</strong></td><td>@order.Buyer.FullName</td><td>@order.CreatedAtUtc.ToLocalTime().ToString("dd.MM.yyyy")</td><td>@order.TotalAmount.ToString("N0") ₽</td><td><span class="status status-@order.Status">@ShopLabels.Order(order.Status)</span></td><td><a class="underlined" asp-action="OrderDetails" asp-route-id="@order.Id">Открыть</a></td></tr>}</tbody></table></div></section>

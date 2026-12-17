@@ -1,0 +1,7 @@
+@model CheckoutViewModel
+@{ ViewData["Title"] = "Оформление заказа"; }
+<section class="container page-header"><p class="eyebrow">ОФОРМЛЕНИЕ ЗАКАЗА</p><h1>Оформление заказа</h1><p>Проверьте покупки и заполните адрес доставки.</p></section>
+<section class="container checkout-grid">
+  <form asp-action="Checkout" method="post" class="form-card"><h2>Данные доставки</h2><div asp-validation-summary="All" class="validation"></div><label class="field"><span>Получатель *</span><input asp-for="Recipient" required /></label><label class="field"><span>Телефон *</span><input asp-for="Phone" type="tel" required /></label><label class="field"><span>Адрес доставки *</span><textarea asp-for="Address" rows="3" required></textarea></label><label class="field"><span>Комментарий</span><textarea asp-for="Comment" rows="3"></textarea></label><button class="button button-wide" type="submit">Подтвердить оформление</button><p class="small muted">После оформления заказ получит статус «Ожидает оплаты».</p></form>
+  <aside class="order-summary"><p class="eyebrow">ПРОВЕРЬТЕ КОРЗИНУ</p><h2>Ваш заказ</h2>@foreach(var item in Model.Items){<div class="summary-line"><span>@item.DisplayName × @item.Quantity</span><strong>@item.Total.ToString("N0") ₽</strong></div>}<div class="summary-total"><span>Итого</span><strong>@Model.Total.ToString("N0") ₽</strong></div><a class="underlined" asp-controller="Cart" asp-action="Index">Вернуться в корзину</a></aside>
+</section>

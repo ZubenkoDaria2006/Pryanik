@@ -1,0 +1,152 @@
+@model CustomToyViewModel
+@{
+    ViewData["Title"] = "Конструктор игрушки";
+}
+@section Scripts {
+    <script src="~/js/constructor.js" asp-append-version="true" defer></script>
+}
+<link rel="stylesheet" href="~/css/constructor.css" asp-append-version="true" />
+
+<section class="container constructor-heading">
+    <div>
+        <p class="eyebrow">ИНДИВИДУАЛЬНОЕ УКРАШЕНИЕ</p>
+        <h1>Создайте свою игрушку</h1>
+        <p>Выберите форму и оформление. Изменения сразу появятся на изображении слева.</p>
+    </div>
+</section>
+
+<section class="container constructor-layout">
+    <div class="constructor-visual" aria-label="Предпросмотр индивидуальной игрушки">
+        <div class="visual-head">
+            <span>ВАША ИГРУШКА</span>
+            <span class="preview-state"><span class="preview-state-dot"></span> Предпросмотр</span>
+        </div>
+        <div class="toy-scene" id="toy-scene">
+            <div class="toy-scene-ring"></div>
+            <svg class="toy-render" id="toy-render" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 440" role="img" aria-label="Изображение выбранной игрушки">
+                <defs>
+                    <linearGradient id="toy-gloss" x1=".15" y1="0" x2=".85" y2="1">
+                        <stop offset="0" stop-color="#ffffff" stop-opacity=".52" />
+                        <stop offset=".27" stop-color="#ffffff" stop-opacity=".12" />
+                        <stop offset=".75" stop-color="#000000" stop-opacity=".08" />
+                        <stop offset="1" stop-color="#000000" stop-opacity=".18" />
+                    </linearGradient>
+                    <linearGradient id="toy-glass" x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0" stop-color="#ffffff" stop-opacity=".72" />
+                        <stop offset=".55" stop-color="#ffffff" stop-opacity="0" />
+                        <stop offset="1" stop-color="#ffffff" stop-opacity=".2" />
+                    </linearGradient>
+                    <pattern id="toy-wood" width="38" height="42" patternUnits="userSpaceOnUse">
+                        <path d="M4 3 Q18 9 28 1 M-8 22 Q8 16 24 24 T52 23 M2 38 Q14 34 23 41" fill="none" stroke="#663816" stroke-opacity=".25" stroke-width="2" />
+                    </pattern>
+                    <filter id="toy-shadow" x="-40%" y="-40%" width="180%" height="190%">
+                        <feDropShadow dx="0" dy="15" stdDeviation="13" flood-color="#4b4b37" flood-opacity=".28" />
+                    </filter>
+                    <clipPath id="toy-clip"><path id="toy-clip-path" d="M210 108 A123 123 0 1 1 209.99 108 Z" /></clipPath>
+                </defs>
+                <g id="toy-scale-group" transform="translate(210 222) scale(1) translate(-210 -222)">
+                    <path d="M196 95 V77 Q196 61 210 61 Q224 61 224 77 V95" fill="none" stroke="#bb9365" stroke-width="7" stroke-linecap="round" />
+                    <path d="M189 96 V83 H231 V96" fill="#c4a16d" stroke="#9b7547" stroke-width="2" />
+                    <g filter="url(#toy-shadow)">
+                        <path id="toy-main" d="M210 108 A123 123 0 1 1 209.99 108 Z" fill="#b7483e" stroke="#87362e" stroke-width="5" />
+                        <g clip-path="url(#toy-clip)">
+                            <rect id="toy-light" x="50" y="90" width="320" height="315" fill="url(#toy-gloss)" />
+                            <rect id="toy-wood-layer" x="50" y="90" width="320" height="315" fill="url(#toy-wood)" opacity="0" />
+                            <path id="toy-glass-layer" d="M130 178 Q145 132 207 126" fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round" opacity="0" />
+                        </g>
+                        <path id="toy-inner-border" d="M210 108 A123 123 0 1 1 209.99 108 Z" fill="none" stroke="#fff8e9" stroke-opacity=".5" stroke-width="2" transform="translate(210 222) scale(.91) translate(-210 -222)" />
+                        <g id="toy-snowflake" transform="translate(210 198)" stroke="#fff7e9" stroke-width="4" stroke-linecap="round" opacity=".9">
+                            <path d="M0 -28 V28 M-27 0 H27 M-19 -19 L19 19 M19 -19 L-19 19" />
+                            <path d="M-8 -20 L0 -27 L8 -20 M-8 20 L0 27 L8 20 M-20 -8 L-27 0 L-20 8 M20 -8 L27 0 L20 8" stroke-width="2" />
+                        </g>
+                        <g id="toy-ginger-details" display="none" stroke="#fff3da" stroke-linecap="round">
+                            <circle cx="194" cy="146" r="4" fill="#fff3da" stroke="none" />
+                            <circle cx="226" cy="146" r="4" fill="#fff3da" stroke="none" />
+                            <path d="M195 163 Q210 176 225 163" stroke-width="5" fill="none" />
+                            <path d="M140 206 Q155 230 169 210 M251 210 Q265 230 280 206" stroke-width="5" fill="none" />
+                            <circle cx="210" cy="224" r="6" fill="#fff3da" stroke="none" />
+                            <circle cx="210" cy="248" r="6" fill="#fff3da" stroke="none" />
+                            <path d="M168 315 Q183 302 194 318 M226 318 Q237 302 252 315" stroke-width="5" fill="none" />
+                        </g>
+                        <text id="toy-inscription-visual" x="210" y="295" text-anchor="middle" dominant-baseline="middle" fill="#fff9ed" font-family="Georgia, serif" font-size="17" font-weight="600"></text>
+                    </g>
+                </g>
+            </svg>
+            <span class="toy-scene-note" id="toy-scene-note">Шар · пластик · красный</span>
+        </div>
+        <div class="visual-bottom">
+            <div>
+                <span class="visual-small">ТЕКУЩАЯ СТОИМОСТЬ</span>
+                <strong id="toy-price" aria-live="polite">820 ₽</strong>
+            </div>
+            <span class="visual-small">Цена меняется при выборе параметров</span>
+        </div>
+    </div>
+
+    <form asp-controller="CustomToys" asp-action="Create" method="post" class="constructor-controls" id="toy-creator"
+          data-base="@ToyPricingService.BasePrice"
+          data-shapes='@System.Text.Json.JsonSerializer.Serialize(ToyPricingService.Shapes)'
+          data-sizes='@System.Text.Json.JsonSerializer.Serialize(ToyPricingService.Sizes)'
+          data-materials='@System.Text.Json.JsonSerializer.Serialize(ToyPricingService.Materials)'>
+        <div asp-validation-summary="All" class="validation" role="alert"></div>
+        <div class="creator-title-row"><h2>Параметры игрушки</h2></div>
+        <label class="field creator-name-field">
+            <span>Название *</span>
+            <input asp-for="Name" required maxlength="120" placeholder="Например, Новогодний подарок" />
+        </label>
+
+        <input asp-for="Shape" type="hidden" />
+        <input asp-for="Size" type="hidden" />
+        <input asp-for="Material" type="hidden" />
+        <input asp-for="Color" type="hidden" />
+
+        <fieldset class="creator-choice-section">
+            <legend>Форма</legend>
+            <div class="shape-choices" data-choice-group="Shape">
+                <button type="button" class="shape-choice" data-choice-value="Шар" aria-pressed="true"><span class="shape-choice-icon shape-ball"></span><span>Шар</span></button>
+                <button type="button" class="shape-choice" data-choice-value="Звезда" aria-pressed="false"><span class="shape-choice-icon shape-star"></span><span>Звезда</span></button>
+                <button type="button" class="shape-choice" data-choice-value="Сердце" aria-pressed="false"><span class="shape-choice-icon shape-heart">♥</span><span>Сердце</span></button>
+                <button type="button" class="shape-choice" data-choice-value="Пряник" aria-pressed="false"><span class="shape-choice-icon shape-cookie">✣</span><span>Пряник</span></button>
+            </div>
+        </fieldset>
+
+        <fieldset class="creator-choice-section">
+            <legend>Цвет</legend>
+            <div class="color-choices" data-choice-group="Color">
+                <button type="button" class="color-choice" data-choice-value="Красный" aria-label="Красный" aria-pressed="true"><span style="--swatch:#bd5046"></span>Красный</button>
+                <button type="button" class="color-choice" data-choice-value="Зелёный" aria-label="Зелёный" aria-pressed="false"><span style="--swatch:#4b7660"></span>Зелёный</button>
+                <button type="button" class="color-choice" data-choice-value="Золотой" aria-label="Золотой" aria-pressed="false"><span style="--swatch:#c39a56"></span>Золотой</button>
+                <button type="button" class="color-choice" data-choice-value="Белый" aria-label="Белый" aria-pressed="false"><span style="--swatch:#e9e7de"></span>Белый</button>
+                <button type="button" class="color-choice" data-choice-value="Синий" aria-label="Синий" aria-pressed="false"><span style="--swatch:#486c8a"></span>Синий</button>
+            </div>
+        </fieldset>
+
+        <fieldset class="creator-choice-section">
+            <legend>Материал</legend>
+            <div class="material-choices" data-choice-group="Material">
+                <button type="button" data-choice-value="Пластик" aria-pressed="true"><strong>Пластик</strong><span>Гладкая поверхность</span></button>
+                <button type="button" data-choice-value="Дерево" aria-pressed="false"><strong>Дерево</strong><span>Текстура древесины</span></button>
+                <button type="button" data-choice-value="Стекло" aria-pressed="false"><strong>Стекло</strong><span>Глянцевое покрытие</span></button>
+            </div>
+        </fieldset>
+
+        <fieldset class="creator-choice-section">
+            <legend>Размер</legend>
+            <div class="size-choices" data-choice-group="Size">
+                <button type="button" data-choice-value="Маленький" aria-pressed="false">Маленький</button>
+                <button type="button" data-choice-value="Средний" aria-pressed="true">Средний</button>
+                <button type="button" data-choice-value="Большой" aria-pressed="false">Большой</button>
+            </div>
+        </fieldset>
+
+        <div class="creator-choice-section creator-inscription">
+            <label class="field"><span>Надпись (по желанию)</span><input asp-for="Inscription" maxlength="60" placeholder="Например, С Новым годом!" /></label>
+            <p>Надпись появится на изображении игрушки.</p>
+        </div>
+        <div class="creator-order">
+            <div><span>Стоимость</span><strong id="toy-price-order">820 ₽</strong></div>
+            <button type="submit" class="button button-wide">Добавить свою игрушку в корзину</button>
+            <p>Форма, материал, цвет, размер и надпись сохраняются вместе с заказом.</p>
+        </div>
+    </form>
+</section>

@@ -1,0 +1,6 @@
+@model LoginViewModel
+@{
+ ViewData["Title"] = "Вход";
+}
+<section class="container form-page"><div><p class="eyebrow">ЛИЧНЫЙ КАБИНЕТ</p><h1>Вход в аккаунт</h1><p class="muted">Введите логин и пароль, чтобы перейти к покупкам.</p></div>
+<form asp-action="Login" method="post" class="form-card"><input type="hidden" name="returnUrl" value="@ViewBag.ReturnUrl" /><h2>Войти в кабинет</h2><div asp-validation-summary="All" class="validation"></div><label class="field"><span>Логин</span><input asp-for="Login" autocomplete="username" required /></label><label class="field"><span>Пароль</span><input asp-for="Password" type="password" autocomplete="current-password" required /></label><label class="checkline"><input asp-for="RememberMe" /> Запомнить меня</label><button class="button button-wide" type="submit">Войти</button><p class="muted small">Ещё нет аккаунта? <a asp-action="Register" class="underlined">Зарегистрироваться</a></p></form></section>

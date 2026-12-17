@@ -1,0 +1,93 @@
+@using Microsoft.AspNetCore.Identity
+@inject SignInManager<ApplicationUser> SignInManager
+@inject UserManager<ApplicationUser> UserManager
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#fffaf4" />
+    <title>@(ViewData["Title"] ?? "Интернет-магазин") | Пряник</title>
+    <meta name="description" content="Пряник: новогодние игрушки и праздничный декор." />
+    <link rel="icon" href="~/images/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body>
+    <div class="announcement">Новогодние игрушки и праздничные украшения</div>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a asp-controller="Home" asp-action="Index" class="brand" aria-label="Пряник, главная">
+                <span>пряник<span class="brand-dot">.</span></span>
+            </a>
+
+            <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false">☰</button>
+
+            <nav class="nav-main" aria-label="Основная навигация">
+                <a asp-controller="Catalog" asp-action="Index">Каталог</a>
+                @if (User.IsInRole(ShopRoles.Buyer))
+                {
+                    <a asp-controller="CustomToys" asp-action="Create">Своя игрушка</a>
+                    <a asp-controller="Orders" asp-action="Index">Мои заказы</a>
+                    <a asp-controller="Cart" asp-action="Index">Корзина</a>
+                }
+                @if (User.IsInRole(ShopRoles.Manager))
+                {
+                    <a asp-controller="Manager" asp-action="Index">Товары</a>
+                    <a asp-controller="Manager" asp-action="Orders">Заказы магазина</a>
+                }
+                @if (User.IsInRole(ShopRoles.Administrator))
+                {
+                    <a asp-controller="Admin" asp-action="Index">Пользователи</a>
+                }
+            </nav>
+
+            <div class="user-nav">
+                @if (SignInManager.IsSignedIn(User))
+                {
+                    <span class="greeting">@User.Identity?.Name</span>
+                    <form asp-controller="Account" asp-action="Logout" method="post">
+                        <button class="button-link" type="submit">Выйти</button>
+                    </form>
+                }
+                else
+                {
+                    <a asp-controller="Account" asp-action="Login">Войти</a>
+                    <a asp-controller="Account" asp-action="Register" class="button button-small">Регистрация</a>
+                }
+            </div>
+        </div>
+    </header>
+
+    <main id="main">
+        <div class="container">
+            @if (TempData["Success"] != null)
+            {
+                <div class="flash flash-ok" role="status">@TempData["Success"]</div>
+            }
+            @if (TempData["Error"] != null)
+            {
+                <div class="flash flash-error" role="alert">@TempData["Error"]</div>
+            }
+        </div>
+        @RenderBody()
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div>
+                <span class="brand-mini">пряник.</span>
+                <p>Новогодние игрушки и декор.</p>
+            </div>
+            <div class="footer-right">
+                Каталог, конструктор игрушек и заказы<br />
+                Все покупки в личном кабинете.
+            </div>
+        </div>
+    </footer>
+
+    <script src="~/js/site.js" asp-append-version="true" defer></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

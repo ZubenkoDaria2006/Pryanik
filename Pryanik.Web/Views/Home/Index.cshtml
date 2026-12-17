@@ -1,0 +1,77 @@
+@model List<Product>
+@{
+    ViewData["Title"] = "Новогодние игрушки";
+}
+
+<section class="hero">
+    <div class="container hero-grid">
+        <div class="hero-content">
+            <p class="eyebrow">КОЛЛЕКЦИЯ ЗИМА 2026</p>
+            <h1>Новогодние<br /><em>игрушки</em></h1>
+            <p class="hero-copy">
+                Ёлочные украшения, праздничный декор и игрушки по вашим параметрам.
+                Выберите готовый товар или создайте собственный.
+            </p>
+            <div class="hero-actions">
+                <a class="button" asp-controller="Catalog" asp-action="Index">Каталог товаров</a>
+                @if (User.IsInRole(ShopRoles.Buyer))
+                {
+                    <a class="underlined" asp-controller="CustomToys" asp-action="Create">Создать игрушку</a>
+                }
+                else
+                {
+                    <a class="underlined" asp-controller="Account" asp-action="Register">Создать игрушку</a>
+                }
+            </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+            <div class="hero-art-circle">
+                <img src="/images/ginger.png" alt="" />
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="container section-space">
+    <div class="section-heading">
+        <div>
+            <p class="eyebrow">ПОПУЛЯРНЫЕ ТОВАРЫ</p>
+            <h2>Игрушки для ёлки</h2>
+        </div>
+        <a class="underlined" asp-controller="Catalog" asp-action="Index">Весь каталог</a>
+    </div>
+    <div class="product-grid">
+        @foreach (var product in Model)
+        {
+            <article class="product-card">
+                <a class="product-art" asp-controller="Catalog" asp-action="Details" asp-route-id="@product.Id">
+                    <img src="@product.ImagePath" alt="@product.Name" />
+                </a>
+                <div class="product-details">
+                    <a class="product-name" asp-controller="Catalog" asp-action="Details" asp-route-id="@product.Id">
+                        @product.Name
+                    </a>
+                    <strong>@product.Price.ToString("N0") ₽</strong>
+                </div>
+                <p class="product-subtitle">@product.Characteristics</p>
+            </article>
+        }
+    </div>
+</section>
+
+<section class="feature-band">
+    <div class="container feature-grid">
+        <div>
+            <h3>Каталог</h3>
+            <p>Готовые украшения с изображениями, ценами и описанием.</p>
+        </div>
+        <div>
+            <h3>Конструктор</h3>
+            <p>Выберите форму, материал, размер и цвет игрушки.</p>
+        </div>
+        <div>
+            <h3>Заказы</h3>
+            <p>Состав заказа и текущий статус доступны в личном кабинете.</p>
+        </div>
+    </div>
+</section>

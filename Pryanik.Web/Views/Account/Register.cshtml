@@ -1,0 +1,10 @@
+@model RegisterViewModel
+@{
+ ViewData["Title"] = "Регистрация";
+}
+<section class="container form-page"><div><p class="eyebrow">ЛИЧНЫЙ КАБИНЕТ</p><h1>Регистрация</h1><p class="muted">После регистрации можно добавлять товары в корзину и оформлять заказы.</p></div>
+<form asp-action="Register" method="post" class="form-card"><h2>Создать аккаунт</h2><div asp-validation-summary="All" class="validation"></div>
+<div class="form-two"><label class="field"><span>Фамилия *</span><input asp-for="LastName" required /><span asp-validation-for="LastName" class="validation"></span></label><label class="field"><span>Имя *</span><input asp-for="FirstName" required /><span asp-validation-for="FirstName" class="validation"></span></label></div>
+<label class="field"><span>Отчество</span><input asp-for="MiddleName" /></label><label class="field"><span>Телефон *</span><input asp-for="Phone" type="tel" required /></label><label class="field"><span>Логин *</span><input asp-for="Login" required /></label>
+<div class="form-two"><label class="field"><span>Пароль *</span><input asp-for="Password" type="password" minlength="8" required /></label><label class="field"><span>Повторите пароль *</span><input asp-for="ConfirmPassword" type="password" required /></label></div>
+<button type="submit" class="button button-wide">Зарегистрироваться</button><p class="muted small">Уже есть аккаунт? <a asp-action="Login" class="underlined">Войти</a></p></form></section>
